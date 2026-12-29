@@ -1,0 +1,9 @@
+/build/
+/build-*/
+*.gguf
+*.img
+*.elf
+*.o
+*.log
+/__pycache__/
+/doglink/__pycache__/
